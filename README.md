@@ -1,5 +1,8 @@
 # Prerequisites
 #####
+# git tag - to show all the tags
+# git tag -a V3.3.21 -m "message" - to create a new tag
+# git show v2.0.0 - display more info about particular tag
 - JDK 21
 - Maven 3.9 
 - MySQL 8
